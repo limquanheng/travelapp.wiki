@@ -1,6 +1,6 @@
 Welcome to the travelapp wiki!
 
-Travelapp is a POC application created to plot transport requirements during your tour. Features are documented below.
+Travelapp is a POC application created to plot transport requirements and time needed during your tour. Features are documented below.
 
 ![Social Medium Login](https://cloud.githubusercontent.com/assets/5868501/18230751/1ec51470-72d8-11e6-92ab-3ae8fca4ae77.png)
 Login via social media
@@ -9,7 +9,7 @@ Login via social media
 Create a trip entry
 
 ![Created entry](https://cloud.githubusercontent.com/assets/5868501/18230760/38ac6db6-72d8-11e6-8a45-955d01b8fbca.png)
-Locations entered are assigned address matched in google maps API
+Locations entered are assigned address matched in google maps API. Distance and time calculated according to transportation options.
 
 ![Application linking](https://cloud.githubusercontent.com/assets/5868501/18230763/41727bc0-72d8-11e6-900b-05a61eae7bcc.png)
 ![Uber](https://cloud.githubusercontent.com/assets/5868501/18230765/4aedda1e-72d8-11e6-9aaf-7fcd0a209b95.png)
