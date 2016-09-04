@@ -18,3 +18,15 @@ One click to send coordinates to other applications such as Uber or native googl
 
 ![](https://cloud.githubusercontent.com/assets/5868501/18230769/551ea1c6-72d8-11e6-81c0-e9fb80ff02ec.png)
 One click travel information on locations entered previously, from your current location.
+
+
+
+
+
+Future development out of PoC, could include:
+
+1. Timetable system for To-Do list, allowing shuffling and time calculation.
+2. Including attractions/locations average time spent, allowing user to enter time intended to be spent at that location.
+3. Collabration between different users for view/ entry.
+4. Cost calculation
+5. Attraction reviews
